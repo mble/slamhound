@@ -8,6 +8,6 @@ require (
 )
 
 require (
-	github.com/klauspost/compress v1.9.8 // indirect
+	github.com/klauspost/compress v1.18.7 // indirect
 	google.golang.org/protobuf v1.33.0 // indirect
 )
